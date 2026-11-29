@@ -7,25 +7,25 @@ cask "git-crux" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/git-crux"], must_succeed: false
   end
 
-  version "1.5.5"
+  version "1.5.6"
 
   on_macos do
     on_arm do
-      sha256 "acc467ca45cb9c6d85dafa8a09442fae4915b9d16a355da0fece29d5effce03c"
+      sha256 "14889c0792df65c6156080686bcefe1f50168525e42532f96a0fdca8839e4538"
       url "https://github.com/jonhadfield/git-crux/releases/download/v#{version}/git-crux_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "186ffface42c7730240a4c52100e18ec958c011c72a89378bcfcfcef97f7855d"
+      sha256 "a3359ddd4903ef525a5e45d49e6bb994a1193d875a230649345e79d652865bd6"
       url "https://github.com/jonhadfield/git-crux/releases/download/v#{version}/git-crux_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "dd4d2310248f62a08dbe96156f7a83fd50be0964d621d9caf3aee4d2e6a0df55"
+      sha256 "e99f505a63073e41199e31d7d6af78a470c6bef3622cc9c060599a3f81010ab3"
       url "https://github.com/jonhadfield/git-crux/releases/download/v#{version}/git-crux_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4bc17da370a1d94fcde269359bd501618c291c0c5b9397a54a190dfe3a03b32e"
+      sha256 "5e5751519183055b5947d8d246cd3d547d6b61a34a03fba81b35f67a2bb22fae"
       url "https://github.com/jonhadfield/git-crux/releases/download/v#{version}/git-crux_linux_amd64.tar.gz"
     end
   end
